@@ -19,9 +19,6 @@ cannot change a control verdict, severity, score, or finding.
 ## Project Team
 
 ### Students
-
-| No. | name |
-|---:|---|---|
 | 1 |**Khalid Waleed Abdulraqeeb Al-Sanadi** |
 | 2 |**Ibrahim Jibran Ahmed Nasher Al-Absi** |
 | 3 |**Ibrahim Nasser Muthanna Al-Mithali** |
